@@ -1,13 +1,13 @@
 jupyter~=1.1
 matplotlib~=3.11
-numpy~=2.5
+numpy~=2.6
 p-tqdm~=1.4
 pandas~=3.1
-plotly~=7.2
+plotly~=7.3
 pytz~=2026.6
 requests~=2.34
-scikit-learn~=1.9
-tensorflow~=2.21
+scikit-learn~=1.10
+tensorflow~=2.22
 tqdm~=4.70
 tzlocal~=5.4
 
